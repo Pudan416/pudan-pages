@@ -1,0 +1,24 @@
+# Konstantin Pudan
+
+> Konstantin “Kosta” Pudan is a creative product lead and independent iOS developer. As Creative Lead at Yandex’s 7.47 Studio, he works on Alice AI and helps develop PromptHub. His work spans YandexART, voice experiences for Alice on Yandex Station, YandexGPT prompts for school workbooks and an achievement system for Yandex Browser. He designs and builds two iPhone apps independently, Nowhere and twelf.
+
+## Portfolio
+
+- [Portfolio and case studies](https://pudan.me/kosta.md)
+- [Work index](https://pudan.me/work/)
+
+## Cases
+
+- [Nowhere](https://pudan.me/work/nowhere/nowhere.md) · A visual diary for iPhone
+- [twelf](https://pudan.me/work/twelf/twelf.md) · A personal AI digest for iPhone
+- [PromptHub](https://pudan.me/work/prompthub/prompthub.md) · From the first prompt to Alice AI
+- [Based on Leo Tolstoy](https://pudan.me/work/based-on-leo-tolstoy/based-on-leo-tolstoy.md) · Leo Tolstoy across Yandex services
+- [Who is the Creator?](https://pudan.me/work/who-is-the-creator/who-is-the-creator.md) · Humans and Neural Networks at the Tretyakov Gallery
+- [Sounds Easy](https://pudan.me/work/sounds-easy/sounds-easy.md) · Speech practice with Alice
+- [City by Shedevrum](https://pudan.me/work/city-by-shedevrum/city-by-shedevrum.md) · Generative AI on the streets of Moscow
+- [data.relic](https://pudan.me/work/data-relic/data-relic.md) · An interactive sculpture with SPLACES
+- [Workbooks with cheat-prompts](https://pudan.me/work/workbooks-with-cheat-prompts/workbooks-with-cheat-prompts.md) · Introducing YandexGPT in school workbooks
+- [Tours to Cultures](https://pudan.me/work/tours-to-cultures/tours-to-cultures.md) · Travel guides you can listen to
+- [I’m the best](https://pudan.me/work/im-the-best/im-the-best.md) · Small victories in Yandex Browser
+- [Alice does not sell](https://pudan.me/work/alice-does-not-sell/alice-does-not-sell.md) · Yandex Search and shopping with Alice
+- [Self-Isolation Index](https://pudan.me/work/self-isolation-index/self-isolation-index.md) · A public measure of city activity

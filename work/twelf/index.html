@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>twelf · A personal AI digest for iPhone | Kosta Pudan</title>
+<meta name="description" content="An iPhone widget that writes short notes on a topic you pick. I designed and built twelf, including the topic cards, the widget and the choice of how to generate notes.">
+<link rel="canonical" href="https://pudan.me/work/twelf/">
+<link rel="alternate" type="text/markdown" href="../../work/twelf/twelf.md">
+<meta property="og:title" content="twelf · A personal AI digest for iPhone | Kosta Pudan"><meta property="og:description" content="An iPhone widget that writes short notes on a topic you pick. I designed and built twelf, including the topic cards, the widget and the choice of how to generate notes.">
+<meta property="og:type" content="article"><meta property="og:url" content="https://pudan.me/work/twelf/"><meta property="og:image" content="https://pudan.me/assets/widget.jpg">
+<link rel="icon" href="../../assets/kosta-mark.svg" type="image/svg+xml">
+<link rel="describedby" type="text/plain" href="../../llms.txt">
+<link rel="preload" as="font" href="../../assets/Twelf-Regular.ttf" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="../../assets/analytics.css">
+<script src="../../assets/analytics.js?v=5d533c1780" defer></script>
+<link rel="stylesheet" href="../../style.css?v=10498b1e47">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://pudan.me/#kosta", "name": "Konstantin Pudan", "alternateName": "Kosta Pudan", "url": "https://pudan.me/", "sameAs": ["https://www.linkedin.com/in/kpudan/"], "jobTitle": "Creative Lead", "worksFor": {"@type": "Organization", "name": "Yandex"}, "mainEntityOfPage": "https://pudan.me/", "description": "Konstantin “Kosta” Pudan is a creative product lead and independent iOS developer. As Creative Lead at Yandex’s 7.47 Studio, he works on Alice AI and helps develop PromptHub. His work spans YandexART, voice experiences for Alice on Yandex Station, YandexGPT prompts for school workbooks and an achievement system for Yandex Browser. He designs and builds two iPhone apps independently, Nowhere and twelf."}, {"@type": "WebPage", "@id": "https://pudan.me/work/twelf/", "mainEntity": {"@id": "https://pudan.me/work/twelf/#story"}, "relatedLink": ["https://pudan.me/work/nowhere/", "https://pudan.me/work/prompthub/", "https://pudan.me/work/workbooks-with-cheat-prompts/"]}, {"@type": "Article", "@id": "https://pudan.me/work/twelf/#story", "headline": "twelf · A personal AI digest for iPhone", "description": "An iPhone widget that writes short notes on a topic you pick.", "author": {"@id": "https://pudan.me/#kosta"}, "url": "https://pudan.me/work/twelf/", "image": "https://pudan.me/assets/widget.jpg", "inLanguage": "en", "isPartOf": "https://pudan.me/work/", "citation": ["https://twelf.pudan.me/", "https://twelf.pudan.me/#screens", "https://twelf.pudan.me/#ai", "https://twelf.pudan.me/privacy/", "https://twelf.pudan.me/support/"], "about": {"@type": "MobileApplication", "name": "twelf", "url": "https://twelf.pudan.me/", "operatingSystem": "iOS", "creator": {"@id": "https://pudan.me/#kosta"}}}]}</script>
+</head><body class="case" data-file="twelf.md">
+<header>
+<a class="brand" href="../../">pudan.me</a>
+<nav aria-label="About and contact"><a class="" href="../../assets/kosta-pudan-cv.pdf">CV ↗</a><a class="" href="https://www.linkedin.com/in/kpudan/">LinkedIn ↗</a><a class="" href="mailto:pudantheone@gmail.com">Email ↗</a></nav>
+<div class="toggle" hidden aria-label="Choose format" role="group"><button id="mode-human" aria-pressed="true">Human</button><button id="mode-agent" aria-pressed="false">Agent</button></div>
+</header>
+<main><div class="case-intro"><a class="back" href="../../work/">← All projects</a><p class="category">02 / Independent iPhone app</p><h1>twelf</h1>
+<p class="summary">An iPhone widget that writes short notes on a topic you pick.</p><p class="by">By <a class="" href="../../">Kosta Pudan</a></p>
+<a class="outlink" href="https://twelf.pudan.me/">twelf for iPhone ↗</a></div><div class="story" id="human-view"><figure><div class="widget typographic"><div class="clock" aria-hidden="true"><div class="ticks"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i><i style="--i:12"></i><i style="--i:13"></i><i style="--i:14"></i><i style="--i:15"></i><i style="--i:16"></i><i style="--i:17"></i><i style="--i:18"></i><i style="--i:19"></i><i style="--i:20"></i><i style="--i:21"></i><i style="--i:22"></i><i style="--i:23"></i><i style="--i:24"></i><i style="--i:25"></i><i style="--i:26"></i><i style="--i:27"></i><i style="--i:28"></i><i style="--i:29"></i><i style="--i:30"></i><i style="--i:31"></i><i style="--i:32"></i><i style="--i:33"></i><i style="--i:34"></i><i style="--i:35"></i><i style="--i:36"></i><i style="--i:37"></i><i style="--i:38"></i><i style="--i:39"></i><i style="--i:40"></i><i style="--i:41"></i><i style="--i:42"></i><i style="--i:43"></i><i style="--i:44"></i><i style="--i:45"></i><i style="--i:46"></i><i style="--i:47"></i><i style="--i:48"></i><i style="--i:49"></i><i style="--i:50"></i><i style="--i:51"></i><i style="--i:52"></i><i style="--i:53"></i><i style="--i:54"></i><i style="--i:55"></i><i style="--i:56"></i><i style="--i:57"></i><i style="--i:58"></i><i style="--i:59"></i></div><span>twelf</span></div></div></figure>
+<section class="role"><h2>My role</h2><p>I designed and built twelf, including the topic cards, the widget and the choice of how to generate notes.</p></section><section><h2>A thought that finds its way back</h2><p>I wanted a small surprise every time I picked up my phone. In twelf you write a request in your own words, like “Send me fresh startup ideas.” The request becomes a card you can keep, alongside a question about your city or a joke for later.</p></section><div class="screens"><figure><img alt="Write the request." loading="lazy" src="../../assets/new-card.png"><figcaption>Write the request.</figcaption></figure><figure><img alt="Keep it as a card." loading="lazy" src="../../assets/cards.png"><figcaption>Keep it as a card.</figcaption></figure><figure><img alt="See the next note at a glance." loading="lazy" src="../../assets/widget.jpg"><figcaption>See the next note at a glance.</figcaption></figure></div><section><h2>One request, three places</h2><p>The card holds the subject. The Home Screen widget shows a single note. For the subjects worth an interruption, a scheduled notification can put a fresh note on the Lock Screen. You decide which topics belong there.</p></section><section><h2>Where the AI runs</h2><p>With twelf AI, the service prepares notes and supports up to three scheduled notifications a day. With your own API key you generate notes on demand and keep them in the widget. Requests go directly to the provider you choose, which may charge for usage.</p></section><section><h2>What stays on the phone</h2><p>The collection lives on the iPhone. The widget reads a local copy, and a personal API key stays in the iOS Keychain. Generating a new note sends the topic and recent note history to the selected service to help avoid repeats.</p></section>
+<section class="credits"><h2>Project links &amp; credits</h2><a class="" href="https://twelf.pudan.me/">twelf for iPhone ↗</a><a class="" href="https://twelf.pudan.me/#screens">From topic to widget ↗</a><a class="" href="https://twelf.pudan.me/#ai">AI options ↗</a><a class="" href="https://twelf.pudan.me/privacy/">Privacy and provider requests ↗</a><a class="" href="https://twelf.pudan.me/support/">Support ↗</a></section>
+<section class="related"><h2>Related work</h2><a href="../../work/nowhere/"><strong>Nowhere ↗</strong><span>Two ways to spend less time scrolling. One saves a moment from your day, the other brings an idea to your Home Screen.</span></a><a href="../../work/prompthub/"><strong>PromptHub ↗</strong><span>Where a topic goes next, from a conversation with Alice to a recurring note on a phone.</span></a><a href="../../work/workbooks-with-cheat-prompts/"><strong>Workbooks with cheat-prompts ↗</strong><span>Putting a useful prompt on a surface people already look at.</span></a></section></div><section id="brief" hidden aria-label="Portfolio in Markdown"><div class="actions"><strong>twelf.md</strong><button id="save">Download ↓</button><button id="copy">Copy Markdown</button></div>
+<span id="status" role="status"></span><div class="jump"><a class="" href="../../work/twelf/twelf.md">Open .md</a><a class="" href="../../work/nowhere/#agent">Nowhere ↗</a><a class="" href="../../work/prompthub/#agent">PromptHub ↗</a><a class="" href="../../work/workbooks-with-cheat-prompts/#agent">Workbooks with cheat-prompts ↗</a></div><pre tabindex="0"># twelf · A personal AI digest for iPhone
+
+[Konstantin “Kosta” Pudan](https://pudan.me/) · Independent iPhone app · [Case study](https://pudan.me/work/twelf/)
+
+An iPhone widget that writes short notes on a topic you pick.
+
+**My role** · I designed and built twelf, including the topic cards, the widget and the choice of how to generate notes.
+
+## A thought that finds its way back
+
+I wanted a small surprise every time I picked up my phone. In twelf you write a request in your own words, like “Send me fresh startup ideas.” The request becomes a card you can keep, alongside a question about your city or a joke for later.
+
+## One request, three places
+
+The card holds the subject. The Home Screen widget shows a single note. For the subjects worth an interruption, a scheduled notification can put a fresh note on the Lock Screen. You decide which topics belong there.
+
+## Where the AI runs
+
+With twelf AI, the service prepares notes and supports up to three scheduled notifications a day. With your own API key you generate notes on demand and keep them in the widget. Requests go directly to the provider you choose, which may charge for usage.
+
+## What stays on the phone
+
+The collection lives on the iPhone. The widget reads a local copy, and a personal API key stays in the iOS Keychain. Generating a new note sends the topic and recent note history to the selected service to help avoid repeats.
+
+## Project links and credits
+
+- [twelf for iPhone](https://twelf.pudan.me/)
+- [From topic to widget](https://twelf.pudan.me/#screens)
+- [AI options](https://twelf.pudan.me/#ai)
+- [Privacy and provider requests](https://twelf.pudan.me/privacy/)
+- [Support](https://twelf.pudan.me/support/)
+
+## Related work
+
+- [Nowhere](https://pudan.me/work/nowhere/) · Two ways to spend less time scrolling. One saves a moment from your day, the other brings an idea to your Home Screen.
+- [PromptHub](https://pudan.me/work/prompthub/) · Where a topic goes next, from a conversation with Alice to a recurring note on a phone.
+- [Workbooks with cheat-prompts](https://pudan.me/work/workbooks-with-cheat-prompts/) · Putting a useful prompt on a surface people already look at.
+</pre></section></main>
+<footer><a class="" href="../../">Konstantin Pudan</a><a class="" href="../../work/">All case studies</a><a class="" href="../../work/twelf/twelf.md">Markdown ↓</a><a class="" href="../../privacy/">Privacy</a></footer>
+<script src="../../portfolio.js?v=0f3a23c6ec"></script>
+</body></html>
