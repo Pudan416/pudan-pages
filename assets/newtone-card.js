@@ -55,8 +55,84 @@
     columns = next;
   }
 
+  // The image is 4:5, cropped vertically at 54%. Match the wave tips to
+  // the edges of the photographed prism in those same image coordinates.
+  function paintPrismSignal(progress, canvasHeight) {
+    const imageHeight = width * 1.25;
+    const imageTop = (canvasHeight - imageHeight) * .54;
+    const entryX = width * .388;
+    const entryY = imageTop + imageHeight * .693;
+    const exitX = width * .627;
+    const exitY = imageTop + imageHeight * .711;
+    const steady = progress >= 1;
+    const time = steady ? 0 : progress;
+    const pulseX = width * (clamp((progress - .08) / .92) * 1.26 - .12);
+
+    traceSound({
+      from: [0, entryY - 62], to: [entryX, entryY],
+      color: '#d3f3ff', amplitude: 31, cycles: 8.5, phase: .6,
+      startTaper: 0, endTaper: .13, thickness: 5.8,
+    }, pulseX, time, steady);
+
+    traceSound({
+      from: [entryX, entryY], to: [exitX, exitY],
+      color: '#99cfff', amplitude: 12, cycles: 8, phase: .9,
+      startTaper: .12, endTaper: .12, thickness: 4.4,
+    }, pulseX, time, steady);
+
+    for (const [offset, color, amplitude, cycles, phase] of [
+      [-111, '#ff9385', 22, 6.5, .5],
+      [-1, '#71f5ef', 29, 11.5, 1.5],
+      [108, '#cdaaff', 25, 8, 3.1],
+    ]) {
+      traceSound({
+        from: [exitX, exitY], to: [width, exitY + offset],
+        color, amplitude, cycles, phase,
+        startTaper: .19, endTaper: 0, thickness: 5.3,
+      }, pulseX - Math.abs(offset) * .12, time, steady);
+    }
+
+    for (const [x, y] of [[entryX, entryY], [exitX, exitY]]) {
+      const intensity = steady ? 0 : peak(pulseX - x, 34);
+      const radius = 19 + 19 * intensity;
+      const spot = ctx.createRadialGradient(x, y, 0, x, y, radius);
+      spot.addColorStop(0, intensity > .6 ? '#effaffda' : '#bddbff70');
+      spot.addColorStop(1, '#c8eeff00');
+      ctx.fillStyle = spot;
+      ctx.fillRect(x - radius, y - radius, radius * 2, radius * 2);
+    }
+  }
+
+  function traceSound(wave, pulseX, time, steady) {
+    const [x0, y0] = wave.from;
+    const [x1, y1] = wave.to;
+    const steps = Math.ceil((x1 - x0) / 2.4);
+    ctx.beginPath();
+    ctx.moveTo(x0, y0);
+    for (let index = 1; index <= steps; index++) {
+      const fraction = index / steps;
+      const x = x0 + (x1 - x0) * fraction;
+      const taper = (wave.startTaper ? clamp(fraction / wave.startTaper) : 1) *
+        (wave.endTaper ? clamp((1 - fraction) / wave.endTaper) : 1);
+      const energy = .25 + .72 * peak(fraction - .38, .16) +
+        .52 * peak(fraction - .76, .13) + (steady ? 0 : .55 * peak(x - pulseX, 29));
+      const phase = Math.PI * 2 * wave.cycles * fraction + wave.phase - time * 18;
+      const motion = .78 * Math.sin(phase) + .22 * Math.sin(phase * 1.64 + wave.phase);
+      const baseline = y0 + (y1 - y0) * fraction;
+      ctx.lineTo(x, baseline + taper * energy * wave.amplitude * motion);
+    }
+    ctx.strokeStyle = wave.color + '2c';
+    ctx.lineWidth = wave.thickness + 8;
+    ctx.stroke();
+    ctx.strokeStyle = wave.color;
+    ctx.lineWidth = wave.thickness;
+    ctx.stroke();
+  }
+
   function paint(progress) {
-    ctx.clearRect(0, 0, width, width * canvas.height / canvas.width);
+    const canvasHeight = width * canvas.height / canvas.width;
+    ctx.clearRect(0, 0, width, canvasHeight);
+    paintPrismSignal(progress, canvasHeight);
     const head = -145 + 1320 * progress;
     const settled = progress >= 1;
 

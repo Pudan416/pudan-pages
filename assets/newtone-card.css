@@ -2,6 +2,10 @@
   margin-block: 0;
 }
 
+#newtone .primary::after {
+  inset: 84% 0 0;
+}
+
 .newtone-cover {
   background: #1808ed;
   isolation: isolate;
