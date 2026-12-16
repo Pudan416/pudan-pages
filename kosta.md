@@ -6,7 +6,7 @@ Konstantin “Kosta” Pudan is a creative product lead and independent iOS deve
 
 All first-person descriptions are Kosta’s. Project figures are reported by the teams or the author. Links accompany each case.
 
-## [NewTone](https://newtone.kostill.chatgpt.site/)
+## [NewTone](https://newtone.pudan.me/)
 
 A local voice filter for macOS that makes automatic transcription harder.
 
