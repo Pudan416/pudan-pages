@@ -5,7 +5,6 @@
   if (!ctx) return;
 
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-  const canHover = matchMedia('(hover: hover)');
   const width = 1000;
   const centerY = 360;
   const titleWidth = 736;
@@ -34,7 +33,6 @@
   let columns = [];
   let frame = 0;
   let startedAt = null;
-  let hasPlayed = false;
 
   function readColumns(cssWidth) {
     const spacing = Math.max(3.3, 900 / cssWidth);
@@ -57,14 +55,13 @@
 
   // The image is 4:5, cropped vertically at 54%. Match the wave tips to
   // the edges of the photographed prism in those same image coordinates.
-  function paintPrismSignal(progress, canvasHeight) {
+  function paintPrismSignal(progress, canvasHeight, time) {
     const imageHeight = width * 1.25;
     const imageTop = (canvasHeight - imageHeight) * .54;
     const entryX = width * .384;
     const exitX = width * .627;
     const signalY = imageTop + imageHeight * .699;
     const steady = progress >= 1;
-    const time = steady ? 0 : progress;
     const pulseX = width * (clamp((progress - .08) / .92) * 1.26 - .12);
 
     traceSound({
@@ -131,10 +128,11 @@
     ctx.stroke();
   }
 
-  function paint(progress) {
+  function paint(progress, time = 0) {
+    if (!canvas.width || !canvas.height) return;
     const canvasHeight = width * canvas.height / canvas.width;
     ctx.clearRect(0, 0, width, canvasHeight);
-    paintPrismSignal(progress, canvasHeight);
+    paintPrismSignal(progress, canvasHeight, time);
     const head = -145 + 1320 * progress;
     const settled = progress >= 1;
 
@@ -194,7 +192,7 @@
 
   function resize() {
     const { width: cssWidth, height: cssHeight } = cover.getBoundingClientRect();
-    if (!cssWidth || !cssHeight) return;
+    if (!(cssWidth >= 1 && cssHeight >= 1)) return;
     const pixelRatio = Math.min(devicePixelRatio || 1, 3);
     canvas.width = Math.round(cssWidth * pixelRatio);
     canvas.height = Math.round(cssHeight * pixelRatio);
@@ -209,10 +207,9 @@
 
   function step(now) {
     startedAt ??= now;
-    const progress = clamp((now - startedAt) / duration);
-    paint(progress);
-    if (progress < 1) frame = requestAnimationFrame(step);
-    else stop();
+    const elapsed = (now - startedAt) / duration;
+    paint(clamp(elapsed), elapsed);
+    frame = requestAnimationFrame(step);
   }
 
   function play() {
@@ -222,20 +219,11 @@
 
   resize();
   new ResizeObserver(resize).observe(cover);
-  const observer = new IntersectionObserver(([entry]) => {
-    if (entry.isIntersecting && !hasPlayed) {
-      hasPlayed = true;
-      play();
-    }
-  }, { threshold: .3 });
-  observer.observe(cover);
-  cover.addEventListener('pointerenter', () => {
-    if (canHover.matches && hasPlayed) play();
+  const card = cover.closest('.primary');
+  card.addEventListener('previewstart', play);
+  card.addEventListener('previewend', () => {
+    stop();
+    paint(1);
   });
-  reducedMotion.addEventListener('change', () => {
-    if (reducedMotion.matches) {
-      stop();
-      paint(1);
-    }
-  });
+  if (card.classList.contains('preview')) play();
 })();

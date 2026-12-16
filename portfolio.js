@@ -73,3 +73,92 @@ el('#save').onclick=()=>{
   })
 }
 restore()
+
+// One active preview at a time. Keep every poster in place until video plays.
+function setupPreviews() {
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)')
+  const visible = new Set()
+  let hovered, focused, active
+  function sync() {
+    const next = !document.hidden && !reduced.matches && !agent &&
+      [hovered, focused].find(card => visible.has(card) && !card.closest('[hidden]'))
+    if (next === active) return
+    if (active) {
+      active.classList.remove('preview')
+      active.dispatchEvent(new Event('previewend'))
+      const video = active.querySelector('video')
+      if (video) {
+        video.pause()
+        video.classList.remove('playing')
+      }
+    }
+    active = next
+    if (!active) return
+    active.classList.add('preview')
+    active.dispatchEvent(new Event('previewstart'))
+    const video = active.querySelector('video')
+    if (video) {
+      if (!video.src) video.src = video.dataset.src
+      video.muted = true
+      video.play().catch(() => video.classList.remove('playing'))
+    }
+  }
+  const observer = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (entry.isIntersecting) visible.add(entry.target)
+      else visible.delete(entry.target)
+    }
+    sync()
+  })
+  for (const card of all('#tiles .primary')) {
+    observer.observe(card)
+    card.addEventListener('pointerenter', e => {
+      if (e.pointerType !== 'touch') { hovered = card; sync() }
+    })
+    card.addEventListener('pointerleave', () => { hovered = null; sync() })
+    card.addEventListener('focus', () => {
+      if (card.matches(':focus-visible')) { focused = card; sync() }
+    })
+    card.addEventListener('blur', () => { focused = null; sync() })
+    const video = card.querySelector('video')
+    if (video) video.addEventListener('playing', () => {
+      if (active === card) video.classList.add('playing')
+    })
+  }
+  reduced.addEventListener('change', sync)
+  document.addEventListener('visibilitychange', sync)
+  window.addEventListener('pagehide', () => { hovered = focused = null; sync() })
+}
+if (filters) setupPreviews()
+
+// Restore the grid on a return from a case, including the active filter.
+try {
+  if (filters) {
+    sessionStorage.removeItem('portfolio-grid')
+    el('#tiles').addEventListener('click', event => {
+      const card = event.target.closest('a.primary')
+      if (card && card.origin === location.origin && !event.metaKey && !event.ctrlKey)
+        sessionStorage.setItem('portfolio-grid', JSON.stringify({hash:location.hash, y:scrollY}))
+    })
+    const back = sessionStorage.getItem('portfolio-return')
+    if (back) {
+      sessionStorage.removeItem('portfolio-return')
+      const {hash, y} = JSON.parse(back)
+      document.fonts.ready.then(() => {
+        if (hash === location.hash) window.scrollTo(0, y)
+      })
+    }
+  } else {
+    const grid = sessionStorage.getItem('portfolio-grid')
+    if (grid) {
+      const {hash} = JSON.parse(grid)
+      for (const a of all('.brand, footer a:first-child')) {
+        a.addEventListener('click', event => {
+          if (agent || event.metaKey || event.ctrlKey) return
+          a.hash = hash
+          sessionStorage.setItem('portfolio-return', grid)
+        })
+      }
+    }
+  }
+} catch { /* Navigation works without session storage. */ }

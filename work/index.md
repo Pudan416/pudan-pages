@@ -2,6 +2,10 @@
 
 Konstantin “Kosta” Pudan is a creative product lead and independent iOS developer. As Creative Lead at Yandex’s 7.47 Studio, he works on Alice AI and helps develop PromptHub. His work spans YandexART, voice experiences for Alice on Yandex Station, YandexGPT prompts for school workbooks and an achievement system for Yandex Browser. He designs and builds two iPhone apps independently, Nowhere and twelf.
 
+## [NewTone](https://newtone.pudan.me/)
+
+A local voice filter for macOS that makes automatic transcription harder.
+
 ## [Nowhere](https://pudan.me/work/nowhere/)
 
 An iPhone diary that turns a day into a picture and a piece of music. I built Nowhere independently, from the product idea and interface to the App Store release. AI was my engineering partner.

@@ -5,7 +5,7 @@
 ## Portfolio
 
 - [Portfolio and case studies](https://pudan.me/kosta.md)
-- [Work index](https://pudan.me/work/)
+- [Work index](https://pudan.me/work/index.md)
 
 ## Cases
 
