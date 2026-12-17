@@ -34,17 +34,11 @@ function restore() {
   update()
 }
 function choose(view, group) {
-  const switched = view !== agent
   agent=view; key=group
   const dest=(agent?'#agent':(key==='all'?'':'#human'))+(key==='all'?'':'/'+key)
   if (location.hash!==dest) history.pushState(null,'',location.href.split('#')[0]+dest)
   update()
   window.scrollTo(0,0)
-  if (switched) {
-    window.trackPortfolioEvent?.(agent ? 'switch_to_agent' : 'switch_to_human', {
-      project_filter: key
-    })
-  }
 }
 el('#mode-human').onclick=()=>choose(false,key)
 el('#mode-agent').onclick=()=>choose(true,key)
@@ -67,10 +61,6 @@ el('#save').onclick=()=>{
   a.download=document.body.dataset.file.replace('.md',(key==='all'?'':'-'+key)+'.md')
   a.click()
   setTimeout(()=>URL.revokeObjectURL(a.href),30000)
-  window.trackPortfolioEvent?.('markdown_download', {
-    file_name: a.download,
-    project_filter: key
-  })
 }
 restore()
 

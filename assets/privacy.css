@@ -1,0 +1,3 @@
+.privacy-copy { max-width: 66ch; margin-top: 34px; color: var(--muted, #706e68); }
+.privacy-copy p { margin: 0 0 18px; }
+.privacy-copy a { color: var(--ink, #22211f); text-decoration: underline; }
