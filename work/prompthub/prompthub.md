@@ -6,9 +6,9 @@ A place to try a first prompt, meet a character or enter a creative challenge.
 
 **My role** · I named PromptHub and led its creative direction. I worked on product positioning, the path into chat, community challenges and AI-assisted editorial tools.
 
-## The moment after “Try it”
+## One screen fewer
 
-A catalogue is useful only if a prompt leads somewhere. I worked on how we described each prompt, what the button promised and what happened when Alice opened. We introduced Characters and Research, and added clarifying questions so the first exchange could be about the visitor’s own task.
+You’d already picked a prompt. Why show it to you again? I proposed removing the preview and worked with the engineering lead to open Alice straight from the catalogue. I also proposed replacing the generic button label with a verb that fit each prompt, like “Read” or “Try”.
 
 ## From 3% to 22%
 

@@ -1,14 +1,10 @@
 # Konstantin “Kosta” Pudan
 
-Konstantin “Kosta” Pudan is a creative product lead and independent iOS developer. As Creative Lead at Yandex’s 7.47 Studio, he works on Alice AI and helps develop PromptHub. His work spans YandexART, voice experiences for Alice on Yandex Station, YandexGPT prompts for school workbooks and an achievement system for Yandex Browser. He designs and builds two iPhone apps independently, Nowhere and twelf.
+Konstantin “Kosta” Pudan builds consumer apps for iPhone and Mac. His iPhone apps include Nowhere, a visual diary, and twelf, an AI digest. He also built NewTone, an experimental voice filter for Mac. As Creative Lead at Yandex, he worked on how people go from browsing prompts to starting a chat with Alice.
 
 [Portfolio](https://pudan.me/) · [CV](https://pudan.me/assets/kosta-pudan-cv.pdf) · [LinkedIn](https://www.linkedin.com/in/kpudan/) · [Email](mailto:pudantheone@gmail.com)
 
 All first-person descriptions are Kosta’s. Project figures are reported by the teams or the author. Links accompany each case.
-
-## [NewTone](https://newtone.pudan.me/)
-
-A local voice filter for macOS that makes automatic transcription harder.
 
 ## Nowhere · A visual diary for iPhone
 
@@ -30,9 +26,9 @@ Pick the moments you lived. Those taps, together with sleep and steps if you con
 
 I learned to give each part of the interface a consistent name and describe what happens after every tap. That let me work through the logic with an AI coding assistant before settling on how a screen should look.
 
-### The first 329 installs
+### Why I built a diary
 
-In June 2026 I wrote about reaching 329 installs after seven months of building solo. That was an early snapshot. The part I had underestimated was finding the people who might want the app. I wrote about that experience alongside the product itself.
+I built Nowhere to let me earn time on social media. I kept opening it to see the day I’d had. So I changed the onboarding, simplified how you add a moment and rewrote the App Store page around the diary. Later, some survey respondents told me they used it without the screen-time controls.
 
 ### Project links and credits
 
@@ -48,44 +44,6 @@ In June 2026 I wrote about reaching 329 installs after seven months of building 
 - [I’m the best](https://pudan.me/work/im-the-best/) · Both turn everyday activity into something worth looking back on.
 - [Tours to Cultures](https://pudan.me/work/tours-to-cultures/) · How sound can bring back a day or introduce you to a place.
 
-## twelf · A personal AI digest for iPhone
-
-Independent iPhone app · [Case study](https://pudan.me/work/twelf/)
-
-An iPhone widget that writes short notes on a topic you pick.
-
-**My role** · I designed and built twelf, including the topic cards, the widget and the choice of how to generate notes.
-
-### A thought that finds its way back
-
-I wanted a small surprise every time I picked up my phone. In twelf you write a request in your own words, like “Send me fresh startup ideas.” The request becomes a card you can keep, alongside a question about your city or a joke for later.
-
-### One request, three places
-
-The card holds the subject. The Home Screen widget shows a single note. For the subjects worth an interruption, a scheduled notification can put a fresh note on the Lock Screen. You decide which topics belong there.
-
-### Where the AI runs
-
-With twelf AI, the service prepares notes and supports up to three scheduled notifications a day. With your own API key you generate notes on demand and keep them in the widget. Requests go directly to the provider you choose, which may charge for usage.
-
-### What stays on the phone
-
-The collection lives on the iPhone. The widget reads a local copy, and a personal API key stays in the iOS Keychain. Generating a new note sends the topic and recent note history to the selected service to help avoid repeats.
-
-### Project links and credits
-
-- [twelf for iPhone](https://twelf.pudan.me/)
-- [From topic to widget](https://twelf.pudan.me/#screens)
-- [AI options](https://twelf.pudan.me/#ai)
-- [Privacy and provider requests](https://twelf.pudan.me/privacy/)
-- [Support](https://twelf.pudan.me/support/)
-
-### Related work
-
-- [Nowhere](https://pudan.me/work/nowhere/) · Two ways to spend less time scrolling. One saves a moment from your day, the other brings an idea to your Home Screen.
-- [PromptHub](https://pudan.me/work/prompthub/) · Where a topic goes next, from a conversation with Alice to a recurring note on a phone.
-- [Workbooks with cheat-prompts](https://pudan.me/work/workbooks-with-cheat-prompts/) · Putting a useful prompt on a surface people already look at.
-
 ## PromptHub · From the first prompt to Alice AI
 
 AI product · Yandex · [Case study](https://pudan.me/work/prompthub/)
@@ -94,9 +52,9 @@ A place to try a first prompt, meet a character or enter a creative challenge.
 
 **My role** · I named PromptHub and led its creative direction. I worked on product positioning, the path into chat, community challenges and AI-assisted editorial tools.
 
-### The moment after “Try it”
+### One screen fewer
 
-A catalogue is useful only if a prompt leads somewhere. I worked on how we described each prompt, what the button promised and what happened when Alice opened. We introduced Characters and Research, and added clarifying questions so the first exchange could be about the visitor’s own task.
+You’d already picked a prompt. Why show it to you again? I proposed removing the preview and worked with the engineering lead to open Alice straight from the catalogue. I also proposed replacing the generic button label with a verb that fit each prompt, like “Read” or “Try”.
 
 ### From 3% to 22%
 
@@ -124,6 +82,52 @@ Before launch I built an AI-assisted workflow to prepare 1,000 editorial prompts
 - [Who is the Creator?](https://pudan.me/work/who-is-the-creator/) · Museum Night and the gallery exhibition both invited people to make creative decisions with AI.
 - [Sounds Easy](https://pudan.me/work/sounds-easy/) · Designing the opening exchange and giving a conversation a reason to continue.
 - [I’m the best](https://pudan.me/work/im-the-best/) · Helping someone begin with a concrete example in an AI editor or chat.
+
+## [NewTone](https://newtone.pudan.me/)
+
+A local voice filter for macOS that makes automatic transcription harder.
+
+## twelf · A personal AI digest for iPhone
+
+Independent iPhone app · [Case study](https://pudan.me/work/twelf/)
+
+An iPhone widget that writes short notes on a topic you pick.
+
+**My role** · I designed and built twelf, including the topic cards, the widget and the choice of how to generate notes.
+
+### A thought that finds its way back
+
+I wanted a small surprise every time I picked up my phone. In twelf you write a request in your own words, like “Send me fresh startup ideas.” The request becomes a card you can keep, alongside a question about your city or a joke for later.
+
+### One request, three places
+
+The card holds the subject. The Home Screen widget shows a single note. For the subjects worth an interruption, a scheduled notification can put a fresh note on the Lock Screen. You decide which topics belong there.
+
+### How soon does it repeat itself?
+
+A note can be accurate and still feel familiar. I gave different models the same topics and read the cards, tracking when an idea came back and how much each card cost. I also tested whether showing the model its earlier notes helped. Those costs shaped how many cards I could include in each subscription tier.
+
+### Where the AI runs
+
+With twelf AI, the service prepares notes and supports up to three scheduled notifications a day. With your own API key you generate notes on demand and keep them in the widget. Requests go directly to the provider you choose, which may charge for usage.
+
+### What stays on the phone
+
+The collection lives on the iPhone. The widget reads a local copy, and a personal API key stays in the iOS Keychain. Generating a new note sends the topic and recent note history to the selected service to help avoid repeats.
+
+### Project links and credits
+
+- [twelf for iPhone](https://twelf.pudan.me/)
+- [From topic to widget](https://twelf.pudan.me/#screens)
+- [AI options](https://twelf.pudan.me/#ai)
+- [Privacy and provider requests](https://twelf.pudan.me/privacy/)
+- [Support](https://twelf.pudan.me/support/)
+
+### Related work
+
+- [Nowhere](https://pudan.me/work/nowhere/) · Two ways to spend less time scrolling. One saves a moment from your day, the other brings an idea to your Home Screen.
+- [PromptHub](https://pudan.me/work/prompthub/) · Where a topic goes next, from a conversation with Alice to a recurring note on a phone.
+- [Workbooks with cheat-prompts](https://pudan.me/work/workbooks-with-cheat-prompts/) · Putting a useful prompt on a surface people already look at.
 
 ## Based on Leo Tolstoy · Leo Tolstoy across Yandex services
 

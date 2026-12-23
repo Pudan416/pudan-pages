@@ -191,7 +191,7 @@ try {
   if (filters) {
     sessionStorage.removeItem('portfolio-grid')
     el('#tiles').addEventListener('click', event => {
-      const card = event.target.closest('a.primary')
+      const card = event.target.closest('a')
       if (card && card.origin === location.origin && !event.metaKey && !event.ctrlKey)
         sessionStorage.setItem('portfolio-grid', JSON.stringify({hash:location.hash, y:scrollY}))
     })

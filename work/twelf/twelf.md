@@ -14,6 +14,10 @@ I wanted a small surprise every time I picked up my phone. In twelf you write a 
 
 The card holds the subject. The Home Screen widget shows a single note. For the subjects worth an interruption, a scheduled notification can put a fresh note on the Lock Screen. You decide which topics belong there.
 
+## How soon does it repeat itself?
+
+A note can be accurate and still feel familiar. I gave different models the same topics and read the cards, tracking when an idea came back and how much each card cost. I also tested whether showing the model its earlier notes helped. Those costs shaped how many cards I could include in each subscription tier.
+
 ## Where the AI runs
 
 With twelf AI, the service prepares notes and supports up to three scheduled notifications a day. With your own API key you generate notes on demand and keep them in the widget. Requests go directly to the provider you choose, which may charge for usage.

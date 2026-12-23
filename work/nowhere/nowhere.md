@@ -18,9 +18,9 @@ Pick the moments you lived. Those taps, together with sleep and steps if you con
 
 I learned to give each part of the interface a consistent name and describe what happens after every tap. That let me work through the logic with an AI coding assistant before settling on how a screen should look.
 
-## The first 329 installs
+## Why I built a diary
 
-In June 2026 I wrote about reaching 329 installs after seven months of building solo. That was an early snapshot. The part I had underestimated was finding the people who might want the app. I wrote about that experience alongside the product itself.
+I built Nowhere to let me earn time on social media. I kept opening it to see the day I’d had. So I changed the onboarding, simplified how you add a moment and rewrote the App Store page around the diary. Later, some survey respondents told me they used it without the screen-time controls.
 
 ## Project links and credits
 

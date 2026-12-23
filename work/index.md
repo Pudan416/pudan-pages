@@ -1,10 +1,6 @@
 # Work by Konstantin Pudan
 
-Konstantin “Kosta” Pudan is a creative product lead and independent iOS developer. As Creative Lead at Yandex’s 7.47 Studio, he works on Alice AI and helps develop PromptHub. His work spans YandexART, voice experiences for Alice on Yandex Station, YandexGPT prompts for school workbooks and an achievement system for Yandex Browser. He designs and builds two iPhone apps independently, Nowhere and twelf.
-
-## [NewTone](https://newtone.pudan.me/)
-
-A local voice filter for macOS that makes automatic transcription harder.
+Konstantin “Kosta” Pudan builds consumer apps for iPhone and Mac. His iPhone apps include Nowhere, a visual diary, and twelf, an AI digest. He also built NewTone, an experimental voice filter for Mac. As Creative Lead at Yandex, he worked on how people go from browsing prompts to starting a chat with Alice.
 
 ## [Nowhere](https://pudan.me/work/nowhere/)
 
@@ -12,17 +8,21 @@ An iPhone diary that turns a day into a picture and a piece of music. I built No
 
 [Detailed Markdown](nowhere/nowhere.md)
 
-## [twelf](https://pudan.me/work/twelf/)
-
-An iPhone widget that writes short notes on a topic you pick. I designed and built twelf, including the topic cards, the widget and the choice of how to generate notes.
-
-[Detailed Markdown](twelf/twelf.md)
-
 ## [PromptHub](https://pudan.me/work/prompthub/)
 
 A place to try a first prompt, meet a character or enter a creative challenge. I named PromptHub and led its creative direction. I worked on product positioning, the path into chat, community challenges and AI-assisted editorial tools.
 
 [Detailed Markdown](prompthub/prompthub.md)
+
+## [NewTone](https://newtone.pudan.me/)
+
+A local voice filter for macOS that makes automatic transcription harder.
+
+## [twelf](https://pudan.me/work/twelf/)
+
+An iPhone widget that writes short notes on a topic you pick. I designed and built twelf, including the topic cards, the widget and the choice of how to generate notes.
+
+[Detailed Markdown](twelf/twelf.md)
 
 ## [Based on Leo Tolstoy](https://pudan.me/work/based-on-leo-tolstoy/)
 
