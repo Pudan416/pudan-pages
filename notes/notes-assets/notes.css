@@ -144,8 +144,8 @@ header a {
   letter-spacing: -0.05em;
 }
 .site-pudan .word img {
-  filter: invert(1);
-  border-radius: 9px;
+  filter: none;
+  border-radius: 0;
 }
 .site-twelf .word,
 .site-nowhere .word {
@@ -589,4 +589,22 @@ aside a span {
   .site-nowhere .word {
     font-size: clamp(22px, 7.7vw, 30px);
   }
+}
+
+/* Shared personal-site identity, with an explicit blog label. */
+header .word { gap: 12px; flex-shrink: 0; }
+header .brand-icon { display: block; flex: none; width: 34px; height: 34px; }
+header .brand-copy { display: grid; gap: 1px; }
+header .word .brand-name { display: block; width: 176px; height: auto; max-height: none; filter: none; border-radius: 0; }
+header .blog-label { font: 400 14px/1.2 Onest, sans-serif; letter-spacing: 0; color: var(--muted); }
+header { gap: 18px; }
+@media (max-width: 590px) {
+  header .word { gap: 9px; }
+  header .brand-icon { width: 28px; height: 28px; }
+  header .word .brand-name { width: 140px; }
+  header { gap: 12px; }
+}
+@media (max-width: 360px) {
+  header .word .brand-name { width: 122px; }
+  header nav { gap: 12px; }
 }
