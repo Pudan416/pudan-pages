@@ -13,6 +13,7 @@
 - [PromptHub](https://pudan.me/work/prompthub/prompthub.md) · From the first prompt to Alice AI
 - [NewTone](https://newtone.pudan.me/) · A local voice filter for macOS that makes automatic transcription harder.
 - [twelf](https://pudan.me/work/twelf/twelf.md) · A personal AI digest for iPhone
+- [BrandCook](https://pudan.me/work/brandcook/brandcook.md) · Reusable brand guidelines for AI agents
 - [Based on Leo Tolstoy](https://pudan.me/work/based-on-leo-tolstoy/based-on-leo-tolstoy.md) · Leo Tolstoy across Yandex services
 - [Who is the Creator?](https://pudan.me/work/who-is-the-creator/who-is-the-creator.md) · Humans and Neural Networks at the Tretyakov Gallery
 - [Sounds Easy](https://pudan.me/work/sounds-easy/sounds-easy.md) · Speech practice with Alice

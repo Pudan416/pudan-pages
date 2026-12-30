@@ -24,6 +24,12 @@ An iPhone widget that writes short notes on a topic you pick. I designed and bui
 
 [Detailed Markdown](twelf/twelf.md)
 
+## [BrandCook](https://pudan.me/work/brandcook/)
+
+An open-source tool that turns brand guidelines into reusable instructions for AI agents. I designed the workflow, wrote the instructions and built the checks with AI coding tools.
+
+[Detailed Markdown](brandcook/brandcook.md)
+
 ## [Based on Leo Tolstoy](https://pudan.me/work/based-on-leo-tolstoy/)
 
 A two-year collaboration that lets people step into a Tolstoy novel with Alice AI and explore the writer’s Moscow home in Yandex Maps. I led the creative collaboration. I came up with the concepts and mechanics for individual projects, guided the visual direction through launch and helped set the ground rules for working with the Foundation.
