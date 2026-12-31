@@ -1,1 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="892" viewBox="0 0 800 892"><rect width="800" height="892" fill="#C8AFF0"/><g transform="translate(400 403) scale(2.78)"><path d="M-96 -69 L66 -90 103 64 -70 86Z" fill="#0061FE"/><path d="M-78 1 Q-5 -86 83 -5 Q11 91 -78 1" fill="#F7F5F2"/><circle cx="5" cy="0" r="33" fill="#FA551E"/><circle cx="7" cy="-2" r="19" fill="#0061FE"/><circle cx="18" cy="-11" r="6" fill="#F7F5F2"/></g></svg>
+<svg class="bc-pot" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 357" width="800" height="892" aria-hidden="true" focusable="false">
+<rect width="320" height="357" fill="#d9f0ff"/><g transform="translate(51 55) scale(.68)" fill="#0732b3">
+<path fill-rule="evenodd" d="M81 190C43 157 8 177 11 212C13 244 43 255 77 253L81 190ZM67 205C45 191 31 195 33 211C34 226 53 233 68 231Z M238 188C273 157 311 173 309 209C307 237 283 251 241 254L238 188ZM252 203C277 187 290 196 287 209C285 221 276 228 253 232Z"/>
+<path d="M56 171C55 136 263 137 264 169C266 207 56 208 56 171Z"/>
+<path fill="#d9f0ff" d="M70 171C71 152 249 151 250 169C251 190 70 192 70 171Z"/>
+<path class="bc-tick" d="M145 167C135 164 144 126 174 121C187 121 181 128 175 132C155 144 155 169 145 167Z"/>
+<g transform="translate(80 102)"><g class="bc-red"><path fill="#f02612" d="M-33 0C-34-19-18-34 0-33C18-34 33-20 34 0C34 20 19 33 0 33C-19 33-32 20-33 0Z"/></g></g>
+<g transform="translate(166 60)"><g class="bc-gold"><rect transform="rotate(16)" fill="#ffbd00" x="-30" y="-30" width="60" height="60" rx="3.5"/></g></g>
+<g transform="translate(239 103)"><g class="bc-green"><path fill="#00864c" d="M5-35Q9-40 12-34L36 24Q38 30 32 29L-32 23Q-38 22-34 16Z"/></g></g>
+<path d="M56 170C70 192 243 190 264 168C262 198 269 243 263 265C258 291 236 299 166 300C92 302 63 293 57 265C52 244 59 199 56 170Z"/>
+<path fill="#d9f0ff" fill-rule="evenodd" d="M119 204Q119 201 124 201L164 201C204 200 213 233 187 242C217 252 207 286 165 286L123 286Q119 286 119 281L119 271Q119 267 127 267L127 220Q119 220 119 216ZM153 220L153 236Q169 237 169 228Q169 219 153 220ZM153 250L153 268Q172 269 172 259Q172 249 153 250Z"/>
+</g></svg>
